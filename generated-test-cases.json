@@ -1,74 +1,86 @@
 {
-    "jiraTicket":  "KAN-4",
-    "generatedAt":  "2026-12-29T08:02:48.570Z",
-    "testCases":  [
-                      {
-                          "id":  "TC-NEW-01",
-                          "title":  "Home link navigates to homepage",
-                          "description":  "Verify that clicking the Home navigation link loads the homepage",
-                          "preconditions":  "User is on any other page of the site",
-                          "steps":  [
-                                        "Navigate to the About page",
-                                        "Locate and click the Home link in the navigation bar"
-                                    ],
-                          "expectedResult":  "The homepage loads, the URL ends with \u0027/\u0027 and the homepage heading is visible",
-                          "priority":  "High"
-                      },
-                      {
-                          "id":  "TC-NEW-02",
-                          "title":  "About link opens About page",
-                          "description":  "Verify that the About navigation link opens the About page",
-                          "preconditions":  "User is on the homepage",
-                          "steps":  [
-                                        "Locate and click the About link in the navigation bar"
-                                    ],
-                          "expectedResult":  "The URL contains \u0027/about\u0027 and the About page heading is visible",
-                          "priority":  "High"
-                      },
-                      {
-                          "id":  "TC-NEW-03",
-                          "title":  "Contact link opens Contact page",
-                          "description":  "Verify that the Contact navigation link opens the Contact page",
-                          "preconditions":  "User is on the homepage",
-                          "steps":  [
-                                        "Locate and click the Contact link in the navigation bar"
-                                    ],
-                          "expectedResult":  "The URL contains \u0027/contact\u0027 and the Contact page heading is visible",
-                          "priority":  "High"
-                      },
-                      {
-                          "id":  "TC-NEW-04",
-                          "title":  "All navigation buttons work as expected",
-                          "description":  "Ensure each navigation button leads to its respective page",
-                          "preconditions":  "User is on the homepage",
-                          "steps":  [
-                                        "Iterate through each navigation button (Home, About, Contact) and click it"
-                                    ],
-                          "expectedResult":  "Each click loads the correct page with matching URL and visible heading",
-                          "priority":  "Medium"
-                      },
-                      {
-                          "id":  "TC-NEW-05",
-                          "title":  "Invalid URL shows 404 error page",
-                          "description":  "Verify that navigating to a non‑existent URL displays the error page",
-                          "preconditions":  "None",
-                          "steps":  [
-                                        "Enter an invalid URL such as \u0027/nonexistentpage\u0027 in the browser address bar and press Enter"
-                                    ],
-                          "expectedResult":  "The server returns HTTP 404 and the error page displays a \u0027Not Found\u0027 message",
-                          "priority":  "High"
-                      },
-                      {
-                          "id":  "TC-NEW-07",
-                          "title":  "Button on About page performs expected action",
-                          "description":  "Validate that a button on the About page (e.g., \u0027Learn More\u0027) works",
-                          "preconditions":  "User is on the About page",
-                          "steps":  [
-                                        "Locate the \u0027Learn More\u0027 button on the About page",
-                                        "Click the button"
-                                    ],
-                          "expectedResult":  "The button triggers its intended action, such as navigating to a detailed section or opening a modal, and the expected element becomes visible",
-                          "priority":  "Low"
-                      }
-                  ]
+  "jiraTicket": "KAN-4",
+  "generatedAt": "2026-12-29T09:12:22.823Z",
+  "testCases": [
+    {
+      "id": "TC-NEW-01",
+      "title": "Home link navigates to homepage",
+      "description": "Verify that clicking the Home navigation link loads the homepage",
+      "preconditions": "User is on any other page of the site",
+      "steps": [
+        "Navigate to the About page",
+        "Locate and click the Home link in the navigation bar"
+      ],
+      "expectedResult": "The homepage loads, the URL ends with '/' and the homepage heading is visible",
+      "priority": "High"
+    },
+    {
+      "id": "TC-NEW-02",
+      "title": "About link opens About page",
+      "description": "Verify that the About navigation link opens the About page",
+      "preconditions": "User is on the homepage",
+      "steps": [
+        "Locate and click the About link in the navigation bar"
+      ],
+      "expectedResult": "The URL contains '/about' and the About page heading is visible",
+      "priority": "High"
+    },
+    {
+      "id": "TC-NEW-03",
+      "title": "Contact link opens Contact page",
+      "description": "Verify that the Contact navigation link opens the Contact page",
+      "preconditions": "User is on the homepage",
+      "steps": [
+        "Locate and click the Contact link in the navigation bar"
+      ],
+      "expectedResult": "The URL contains '/contact' and the Contact page heading is visible",
+      "priority": "High"
+    },
+    {
+      "id": "TC-NEW-04",
+      "title": "All navigation buttons work as expected",
+      "description": "Ensure each navigation button leads to its respective page",
+      "preconditions": "User is on the homepage",
+      "steps": [
+        "Iterate through each navigation button (Home, About, Contact) and click it"
+      ],
+      "expectedResult": "Each click loads the correct page with matching URL and visible heading",
+      "priority": "Medium"
+    },
+    {
+      "id": "TC-NEW-05",
+      "title": "Invalid URL shows 404 error page",
+      "description": "Verify that navigating to a non‑existent URL displays the error page",
+      "preconditions": "None",
+      "steps": [
+        "Enter an invalid URL such as '/nonexistentpage' in the browser address bar and press Enter"
+      ],
+      "expectedResult": "The server returns HTTP 404 and the error page displays a 'Not Found' message",
+      "priority": "High"
+    },
+    {
+      "id": "TC-NEW-07",
+      "title": "Button on About page performs expected action",
+      "description": "Validate that a button on the About page (e.g., 'Learn More') works",
+      "preconditions": "User is on the About page",
+      "steps": [
+        "Locate the 'Learn More' button on the About page",
+        "Click the button"
+      ],
+      "expectedResult": "The button triggers its intended action, such as navigating to a detailed section or opening a modal, and the expected element becomes visible",
+      "priority": "Low"
+    },
+    {
+      "id": "TC-NEW-07",
+      "title": "A/B Testing page shows either Control or Variation heading",
+      "description": "Validate that the A/B Testing page displays a heading that is either \"A/B Test Control\" or \"A/B Test Variation\"",
+      "preconditions": "User is on the homepage",
+      "steps": [
+        "Click the A/B Testing link",
+        "Read the heading text on the resulting page"
+      ],
+      "expectedResult": "Heading text matches exactly \"A/B Test Control\" or \"A/B Test Variation\"",
+      "priority": "High"
+    }
+  ]
 }
